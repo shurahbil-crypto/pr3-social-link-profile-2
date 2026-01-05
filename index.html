@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Social links profile</title>
+
+  <style>
+    @font-face {
+      font-family: Inter-Bold;
+      src: url('./assets/fonts/static/Inter-Bold.ttf');
+    }
+
+    @font-face {
+      font-family: Inter-Regular;
+      src: url('./assets/fonts/static/Inter-Regular.ttf');
+    }
+
+    @font-face {
+      font-family: Inter-SemiBold;
+      src: url('./assets/fonts/static/Inter-SemiBold.ttf');
+    }
+
+    :root {
+      --text-primary: hsl(0, 0%, 100%);
+      --text-secondary: hsl(75, 94%, 57%);
+      --bg-primary: hsl(0, 0%, 8%);
+      --bg-secondary: hsl(0, 0%, 12%);
+      --bg-tertiary: hsl(0, 0%, 20%);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: var(--bg-primary);
+      height: 100vh;
+      width: 100vw;
+    }
+
+    .main-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 25px;
+      gap: 40px;
+      border-radius: 10px;
+
+      @media screen and (max-width: 375px) {
+        width: 90%;
+      }
+
+      color: var(--text-primary);
+      background-color: var(--bg-secondary);
+
+      >img {
+        width: 70px;
+        height: 70px;
+        border-radius: 50px;
+      }
+
+      >.author {
+        text-align: center;
+
+        >h1 {
+          font-family: 'Inter-Bold', 'san-serif';
+          font-size: 1.7rem;
+          margin-block-end: 10px;
+        }
+
+        >address {
+          color: var(--text-secondary);
+          font-style: normal;
+          font-family: 'Inter-SemiBold';
+        }
+      }
+
+      .role {
+        margin-inline: 20px;
+        font-family: 'Inter-regular';
+      }
+
+      ul {
+        list-style: none;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+
+        >li {
+          width: 100%;
+
+          >a {
+            user-select: none;
+            background: var(--bg-tertiary);
+            text-decoration: none;
+            display: inline-block;
+            color: var(--text-primary);
+            border-radius: 5px;
+            padding-block: 15px;
+            width: 100%;
+            font-family: 'Inter-SemiBold';
+
+            &:hover {
+              color: var(--bg-primary);
+              background: var(--text-secondary);
+            }
+          }
+        }
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="main-card">
+      <img src="./assets/images/avatar-jessica.jpeg" />
+      <div class="author">
+        <h1>Jessica Rendall</h1>
+        <address>London, United Kingdom</address>
+      </div>
+      <p class="role">"Front-end developer and avid reader"</p>
+      <ul class="link-list">
+        <li>
+          <a href="#">GitHub</a>
+        </li>
+        <li>
+          <a href="#">Frontend Mentor</a>
+        </li>
+        <li>
+          <a href="#">LinkedIn</a>
+        </li>
+        <li>
+          <a href="#">Twitter</a>
+        </li>
+        <li>
+          <a href="#">Instagram</a>
+        </li>
+      </ul>
+    </div>
+  </main>
+</body>
+
+</html>
